@@ -6,6 +6,9 @@ technologies: [Engineering Ethics, Public Safety]
 image: /assets/images/boeing-737-max.jpg
 ---
 
+**Author:** Mia Paz  
+**NetID:** mkp86
+
 ## Background
 
 Boeing developed the 737 MAX in response to growing competition from Airbus and the demand for more fuel-efficient aircraft. The introduction of larger engines changed the aerodynamic characteristics of the aircraft, leading Boeing to develop the Maneuvering Characteristics Augmentation System (MCAS) to improve its handling.
