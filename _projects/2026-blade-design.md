@@ -38,4 +38,4 @@ We tested the rotor at three wind settings, gradually increasing the load on a m
 
 ### My contribution
 
-I focused on interpreting and communicating the experimental results, including the comparison between predicted and measured power, torque, rotational speed, and power coefficient. I also helped document the design's performance limitations and identify potential improvements for a second iteration.
+I helped finalize the original CAD design of the turbine blade and focused on interpreting and communicating the experimental results, including comparisons between predicted and measured power, torque, rotational speed, and power coefficient. I also helped document the design's performance limitations and identify potential improvements for a second iteration.
