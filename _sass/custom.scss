@@ -201,3 +201,18 @@ footer {
 }
 
 
+
+// Keep the blade-design graph within the project text column.
+main.container .blade-power-figure {
+  width: 400px;
+  max-width: 100%;
+  margin: 1.25rem auto 0.75rem;
+}
+main.container img[src$="blade-design-power.png"] {
+  display: block;
+  width: 400px !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin-left: auto;
+  margin-right: auto;
+}

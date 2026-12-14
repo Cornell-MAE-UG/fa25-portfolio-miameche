@@ -30,8 +30,8 @@ We selected a NACA 4412 airfoil and developed a tapered blade with eight radial 
 
 We tested the rotor at three wind settings, gradually increasing the load on a magnetic particle brake while recording wind speed, torque, and rotational speed. The highest measured power was **0.746 W**; near the design wind condition, the rotor reached **0.522 W at 1,078 RPM**. Although performance fell below our prediction, the blades remained intact and the measured power coefficients were consistently near 0.11 around the peak operating region. The results suggested using airfoil data at lower Reynolds numbers and revising the chord and twist distributions for a redesign.
 
-<figure style="margin: 1.25rem auto 0.75rem; max-width: 500px;">
-  <img src="{{ '/assets/images/blade-design-power.png' | relative_url }}" alt="Measured shaft power versus rotor speed at three wind settings" style="display: block; width: 100%; max-width: 100%; height: auto; margin: 0 auto; border-radius: 4px;" />
+<figure class="blade-power-figure" style="width: 400px; max-width: 100%; margin: 1.25rem auto 0.75rem;">
+  <img class="blade-power-graph" src="{{ '/assets/images/blade-design-power.png' | relative_url }}" alt="Measured shaft power versus rotor speed at three wind settings" width="400" style="display: block; width: 400px !important; max-width: 100% !important; height: auto !important; margin: 0 auto;" />
 </figure>
 
 *Wind tunnel results: measured shaft power versus rotational speed. Peak power occurred near 1,100 RPM across the three runs.*
